@@ -27,7 +27,6 @@ theme_phs <- function() {
       margin = ggplot2::margin(9, 0, 9, 0)
     ),
 
-
     # This leaves the caption text element empty, because it is set elsewhere
     # in the finalise plot function
 
@@ -71,7 +70,6 @@ theme_phs <- function() {
       hjust = 1,
       margin = ggplot2::margin(0, 0, 0, 0, "pt")
     ),
-
 
     # Grid Lines
     # This removes all minor gridlines and adds major vertical gridlines.
