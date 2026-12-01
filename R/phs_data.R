@@ -128,37 +128,53 @@ phs_colour_values <- c(
 #' @export
 phs_palettes <- list(
   "main" = phs_colour_values[c(
-    "phs-purple", "phs-magenta",
-    "phs-blue", "phs-green"
+    "phs-purple",
+    "phs-magenta",
+    "phs-blue",
+    "phs-green"
   )],
   "supporting" = phs_colour_values[c(
-    "phs-graphite", "phs-teal",
-    "phs-liberty", "phs-rust"
+    "phs-graphite",
+    "phs-teal",
+    "phs-liberty",
+    "phs-rust"
   )],
   "all" = phs_colour_values[c(
-    "phs-purple", "phs-magenta",
-    "phs-blue", "phs-green",
-    "phs-graphite", "phs-teal",
-    "phs-liberty", "phs-rust"
+    "phs-purple",
+    "phs-magenta",
+    "phs-blue",
+    "phs-green",
+    "phs-graphite",
+    "phs-teal",
+    "phs-liberty",
+    "phs-rust"
   )],
   "main-purples" = phs_colour_values[c(
-    "phs-purple", "phs-purple-80",
-    "phs-purple-50", "phs-purple-30",
+    "phs-purple",
+    "phs-purple-80",
+    "phs-purple-50",
+    "phs-purple-30",
     "phs-purple-10"
   )],
   "main-magentas" = phs_colour_values[c(
-    "phs-magenta", "phs-magenta-80",
-    "phs-magenta-50", "phs-magenta-30",
+    "phs-magenta",
+    "phs-magenta-80",
+    "phs-magenta-50",
+    "phs-magenta-30",
     "phs-magenta-10"
   )],
   "main-blues" = phs_colour_values[c(
-    "phs-blue", "phs-blue-80",
-    "phs-blue-50", "phs-blue-30",
+    "phs-blue",
+    "phs-blue-80",
+    "phs-blue-50",
+    "phs-blue-30",
     "phs-blue-10"
   )],
   "main-greens" = phs_colour_values[c(
-    "phs-green", "phs-green-80",
-    "phs-green-50", "phs-green-30",
+    "phs-green",
+    "phs-green-80",
+    "phs-green-50",
+    "phs-green-30",
     "phs-green-10"
   )],
   "supporting-graphites" = phs_colour_values[c(
@@ -169,8 +185,10 @@ phs_palettes <- list(
     "phs-graphite-10"
   )],
   "supporting-teals" = phs_colour_values[c(
-    "phs-teal", "phs-teal-80",
-    "phs-teal-50", "phs-teal-30",
+    "phs-teal",
+    "phs-teal-80",
+    "phs-teal-50",
+    "phs-teal-30",
     "phs-teal-10"
   )],
   "supporting-liberties" = phs_colour_values[c(
@@ -181,35 +199,52 @@ phs_palettes <- list(
     "phs-liberty-10"
   )],
   "supporting-rusts" = phs_colour_values[c(
-    "phs-rust", "phs-rust-80",
-    "phs-rust-50", "phs-rust-30",
+    "phs-rust",
+    "phs-rust-80",
+    "phs-rust-50",
+    "phs-rust-30",
     "phs-rust-10"
   )],
   "categories" = phs_colour_values[
     c(
-      "phs-dark-blue", "phs-turquoise", "phs-pink",
-      "phs-orange", "phs-dark-purple", "phs-light-blue",
-      "phs-grey", "phs-light-purple"
+      "phs-dark-blue",
+      "phs-turquoise",
+      "phs-pink",
+      "phs-orange",
+      "phs-dark-purple",
+      "phs-light-blue",
+      "phs-grey",
+      "phs-light-purple"
     )
   ],
   "categories-large" = phs_colour_values[
     c(
-      "phs-dark-blue", "phs-turquoise",
-      "phs-pink", "phs-orange",
-      "phs-grey", "phs-light-blue",
-      "phs-dark-purple", "phs-dark-blue-tint",
-      "phs-turquoise-tint", "phs-pink-tint",
-      "phs-orange-tint", "phs-grey-tint",
-      "phs-light-blue-tint", "phs-light-purple"
+      "phs-dark-blue",
+      "phs-turquoise",
+      "phs-pink",
+      "phs-orange",
+      "phs-grey",
+      "phs-light-blue",
+      "phs-dark-purple",
+      "phs-dark-blue-tint",
+      "phs-turquoise-tint",
+      "phs-pink-tint",
+      "phs-orange-tint",
+      "phs-grey-tint",
+      "phs-light-blue-tint",
+      "phs-light-purple"
     )
   ],
   "rag" = phs_colour_values[
     c("phs-red", "phs-amber", "phs-green-rag")
   ],
   "rag-large" = phs_colour_values[c(
-    "phs-red", "phs-amber",
-    "phs-green-rag", "phs-amber-provisional",
-    "phs-green-provisional", "phs-blue-rag"
+    "phs-red",
+    "phs-amber",
+    "phs-green-rag",
+    "phs-amber-provisional",
+    "phs-green-provisional",
+    "phs-blue-rag"
   )]
 )
 
@@ -219,10 +254,17 @@ phs_palettes <- list(
 phs_palette_types <- list(
   qual = c("main", "supporting", "all"),
   seq = c(
-    "main-purples", "main-magentas",
-    "main-blues", "main-greens",
-    "supporting-graphites", "supporting-teals",
-    "supporting-liberties", "supporting-rusts",
-    "categories", "categories-large", "rag", "rag-large"
+    "main-purples",
+    "main-magentas",
+    "main-blues",
+    "main-greens",
+    "supporting-graphites",
+    "supporting-teals",
+    "supporting-liberties",
+    "supporting-rusts",
+    "categories",
+    "categories-large",
+    "rag",
+    "rag-large"
   )
 )

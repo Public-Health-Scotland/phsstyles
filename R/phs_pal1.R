@@ -3,10 +3,14 @@ phs_pal1 <- function(n, name) {
     stop(paste(name, "is not a valid palette name.\n"))
   }
 
-  if (n > length(phs_palettes[[name]]) & !(name %in% phs_palette_types[["seq"]])) {
+  if (
+    n > length(phs_palettes[[name]]) & !(name %in% phs_palette_types[["seq"]])
+  ) {
     warning(
       paste(
-        "n too large, allowed maximum for palette", name, "is",
+        "n too large, allowed maximum for palette",
+        name,
+        "is",
         length(phs_palettes[[name]])
       ),
       "\nReturning the palette you asked for with that many colors\n"
